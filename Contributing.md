@@ -1,4 +1,4 @@
-# 🤝 Contributing Page Content
+# Contributing
 
 We’re excited that you want to contribute to **cin-dl**! 🎉  
 This page outlines how you can help and the best practices to follow.
@@ -6,21 +6,19 @@ This page outlines how you can help and the best practices to follow.
 ---
 
 ## How to Contribute
+
 1. **Fork** the repository.  
 2. Create a new branch for your change:  
    ```bash
-   git checkout -b feat/my-feature
-````
-
+   ~ » git checkout -b feat/my-feature
+   ```
 3. Make your changes and commit them:
-
    ```bash
-   git commit -m "feat: add my new feature"
+   ~ » git commit -m "feat: add my new feature"
    ```
 4. Push your branch to your fork:
-
    ```bash
-   git push origin feat/my-feature
+   ~ » git push origin feat/my-feature
    ```
 5. Open a **Pull Request** against the `main` branch.
 
